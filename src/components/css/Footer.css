@@ -1,0 +1,123 @@
+/* PageFooter.css */
+
+.footer-container {
+  width: 100vw;        /* Fuerza a ocupar toda la pantalla */
+  position: relative;
+  left: 50%;
+  right: 50%;
+  transform: translateX(-50%); /* Centra horizontalmente en la viewport */
+  margin: 0;
+  padding: 0;
+}
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+.main-content {
+  padding: 0 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  transform: translateX(px); /* ← mueve el contenido 40px a la derecha */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.features-section {
+  background-color: #c81441;
+  color: white;
+  padding: 60px 0;
+  width: 100%;
+  margin: 0;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.feature-item {
+  text-align: center;
+}
+
+.feature-icon {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.feature-title {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0 0 10px 0;
+}
+
+.feature-desc {
+  opacity: 0.8;
+  margin: 0;
+}
+
+.newsletter-section {
+  background-color: #f16c1f;
+  color: white;
+  padding: 60px 40px;
+  text-align: center;
+  width: 100%;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.newsletter-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.newsletter-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin: 0 0 15px 0;
+}
+
+.newsletter-text {
+  font-size: 18px;
+  opacity: 0.9;
+  margin: 0 0 30px 0;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 15px;
+  max-width: 600px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.newsletter-input {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: none;
+  font-size: 16px;
+  min-width: 300px;
+  margin: 0;
+  background-color: rgba(248, 248, 248, 0.921);
+  color: #f16c1f;
+}
+
+.newsletter-button {
+  background-color: white;
+  color: #f16c1f;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}

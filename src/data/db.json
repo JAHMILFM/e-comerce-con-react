@@ -1,0 +1,1386 @@
+{
+  "Usuario": [
+    {
+      "id": "admin",
+      "password": "1234",
+      "nombre": "Administrador",
+      "correo": "admin@tienda.com",
+      "telefono": "940267412",
+      "tipo": "admin"
+    },
+    {
+      "id": "juan",
+      "password": "clave1234",
+      "nombre": "Juan Pérez",
+      "correo": "juan@example.com",
+      "tipo": "cliente"
+    },
+    {
+      "id": "anthony",
+      "password": "123",
+      "nombre": "anthony",
+      "correo": "anthonysubilete@gmail.com",
+      "telefono": "940267412",
+      "tipo": "cliente",
+      "uuid": "1ab4ca04-5b9d-4b71-ae87-becc2b5eac80"
+    },
+    {
+      "id": "rubi",
+      "password": "123",
+      "nombre": "rubi",
+      "correo": "rubi@gmai.com",
+      "telefono": "948513456",
+      "tipo": "cliente",
+      "uuid": "e727823d-fc2e-499c-9d52-687ab093bff0"
+    },
+    {
+      "id": "samir",
+      "password": "123",
+      "nombre": "samir deyber",
+      "correo": "samir@gmail.com",
+      "telefono": "948513456",
+      "tipo": "cliente",
+      "uuid": "a4bef10c-dd41-495c-8a2c-e12f24b59016"
+    }
+  ],
+  "Categories": [
+    {
+      "name": "Laptops",
+      "count": 25,
+      "icon": "💻",
+      "color": "#3B82F6",
+      "id": "bd3f"
+    },
+    {
+      "name": "Celulares",
+      "count": 40,
+      "icon": "📱",
+      "color": "#10B981",
+      "id": "8b36"
+    },
+    {
+      "name": "Gaming",
+      "count": 18,
+      "icon": "🎮",
+      "color": "#F59E0B",
+      "id": "5b95"
+    },
+    {
+      "name": "Tablets",
+      "icon": "📟",
+      "count": 78,
+      "color": "#ea580c",
+      "id": "83cf"
+    },
+    {
+      "name": "Audio",
+      "icon": "🎧",
+      "count": 78,
+      "color": "#ea580c",
+      "id": "83cf"
+    },
+    {
+      "name": "Accesorios",
+      "icon": "🔌",
+      "count": 445,
+      "color": "#0891b2",
+      "id": "9e54"
+    }
+  ],
+  "HeroSlides": [
+    {
+      "id": "1",
+      "productId": 1,
+      "title": "iPhone 15 Pro Max",
+      "subtitle": "El smartphone más avanzado",
+      "description": "Experimenta la innovación con el nuevo iPhone 15 Pro Max",
+      "image": "https://es.t-mobile.com/sdcdn/dtmobile/content/dam/digx/tmobile/us/en/devices/apple/apple-iphone-15/river/hero_small_2x.png?1694035518950",
+      "price": "Desde $299",
+      "originalPrice": 1299,
+      "discount": "8%",
+      "rating": 4.8,
+      "reviews": 2847,
+      "category": "Smartphones",
+      "brand": "Apple"
+    },
+    {
+      "id": "2",
+      "productId": 2,
+      "title": "MacBook Pro M3",
+      "subtitle": "Potencia sin límites",
+      "description": "El rendimiento que necesitas para crear sin restricciones",
+      "image": "https://cdn.shopify.com/s/files/1/0612/1603/0835/files/hero_small_2x-mba-m3.png?1708555710106",
+      "price": "Desde $1,999",
+      "discount": "Envío gratis"
+    },
+    {
+      "id": "3",
+      "productId": 3,
+      "title": "AirPods Pro 2",
+      "subtitle": "Lleva tu música al siguiente nivel",
+      "description": "Descubre nuestra colección de productos gaming",
+      "image": "https://www.connection.com/media/mpucpnob/2826835-apple-airpods-pro-2.png?b=105627",
+      "price": "Desde $299",
+      "discount": "Hasta 25% OFF"
+    }
+  ],
+  "Producto": [
+    {
+      "id": "1",
+      "name": "iPhone 15 Pro Max",
+      "price": 1199,
+      "originalPrice": 1299,
+      "image": "https://oechsle.vteximg.com.br/arquivos/ids/18373451/image-c7f8219b69924f4f98e7c9c994a7e823.jpg?v=638566858997030000",
+      "images": [
+        "https://oechsle.vteximg.com.br/arquivos/ids/18373451/image-c7f8219b69924f4f98e7c9c994a7e823.jpg?v=638566858997030000",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKfJYOZqx8SSN-ksvHTSYFhi7o1xFSmidRtbrbpFoQg7GGQ40mvnkDfr8ajhMCCzff4uE&usqp=CAU",
+        "https://pe.tiendasishop.com/cdn/shop/files/IMG-10935081_533x.jpg?v=1722624491",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrJn2AdWp_pBu33hrswU0B83_-NoFPWsDXAg&s"
+      ],
+      "rating": 4.8,
+      "reviews": 2847,
+      "category": "Smartphones",
+      "badge": "Bestseller",
+      "discount": "8%",
+      "inStock": true,
+      "stockCount": 25,
+      "description": "iPhone 15 Pro Max con diseño de titanio y chip A17 Pro en la categoría Smartphones.",
+      "features": [
+        "Pantalla Super Retina XDR de 6.7 pulgadas",
+        "Chip A17 Pro con GPU de 6 núcleos",
+        "Cámara triple de 48MP con modo retrato avanzado",
+        "Grabación de video en 4K a 60 fps",
+        "Conectividad 5G para velocidades ultrarrápidas"
+      ],
+      "specifications": {
+        "Dimensiones": "160.7 x 77.6 x 7.85 mm",
+        "Peso": "221 g",
+        "Batería": "4323 mAh con carga rápida",
+        "Sistema Operativo": "iOS 17",
+        "Colores Disponibles": "Titanio Natural"
+      },
+      "sizes": [
+        "128GB",
+        "256GB",
+        "512GB",
+        "1TB"
+      ],
+      "colors": [
+        "Titanio Natural",
+        "Titanio Azul",
+        "Titanio Blanco"
+      ],
+      "brand": "Apple",
+      "location": "Madrid",
+      "timeLeft": "2 días",
+      "isFlashSale": true,
+      "isFeatured": true
+    },
+    {
+      "id": "2",
+      "name": "MacBook Pro M3",
+      "price": 1999,
+      "originalPrice": 2199,
+      "image": "https://bexo.com.pe/cdn/shop/files/silver.jpg?v=1705681520&width=1500",
+      "images": [
+        "https://bexo.com.pe/cdn/shop/files/silver.jpg?v=1705681520&width=1500",
+        "https://www.notebookcheck.org/fileadmin/Notebooks/Apple/MacBook_Pro_14_2023_M3_Max/IMG_1008.JPG",
+        "https://www.peru-smart.com/wp-content/uploads/2024/09/LAMA1000GRIS-512GBSSD_0.jpg",
+        "https://cdsassets.apple.com/live/7WUAS350/images/tech-specs/macbook-pro-14-inch-m3-pro-or-m3.png"
+      ],
+      "rating": 4.9,
+      "reviews": 1523,
+      "category": "Laptops",
+      "badge": "Nuevo",
+      "discount": "9%",
+      "inStock": true,
+      "stockCount": 15,
+      "description": "MacBook Pro M3 con rendimiento profesional para tareas exigentes.",
+      "features": [
+        "Pantalla Liquid Retina XDR de 14 pulgadas",
+        "Chip M3 Pro con CPU de 12 núcleos",
+        "Hasta 18 horas de batería",
+        "Cámara FaceTime HD de 1080p",
+        "Conectividad Thunderbolt 4 y HDMI"
+      ],
+      "specifications": {
+        "Dimensiones": "312.6 x 227.4 x 15.5 mm",
+        "Peso": "1.6 kg",
+        "Batería": "70 Wh con carga rápida",
+        "Sistema Operativo": "macOS Ventura",
+        "Colores Disponibles": "Plata, Gris Espacial"
+      },
+      "sizes": [
+        "512GB",
+        "1TB",
+        "2TB"
+      ],
+      "colors": [
+        "Plata",
+        "Gris Espacial"
+      ],
+      "brand": "Apple",
+      "location": "Lima",
+      "timeLeft": "1 día",
+      "isFlashSale": true,
+      "isFeatured": true
+    },
+    {
+      "id": "3",
+      "name": "AirPods Pro 2",
+      "price": 249,
+      "originalPrice": 279,
+      "image": "https://pe.tiendasishop.com/cdn/shop/files/IMG-14912675.jpg?v=1727286009&width=823",
+      "images": [
+        "https://pe.tiendasishop.com/cdn/shop/files/IMG-14912675.jpg?v=1727286009&width=823",
+        "https://www.apple.com/v/airpods-pro/n/images/meta/og__eui2mpgzwyaa_overview.png",
+        "https://www.dastore.pe/cdn/shop/files/case-ringke-silicone-airpods-pro-2ringke5-6-9-crsap2sm-794382.jpg?v=1733248947",
+        "https://mac-center.com.pe/cdn/shop/files/AirPods_Pro_2nd_Gen_with_USB-C_PDP_Image_Position-1__global.jpg?v=1700336448"
+      ],
+      "rating": 4.7,
+      "reviews": 3421,
+      "category": "Audio",
+      "badge": "Oferta",
+      "discount": "11%",
+      "inStock": false,
+      "stockCount": 0,
+      "description": "Auriculares con cancelación activa de ruido y sonido espacial personalizado.",
+      "features": [
+        "Cancelación activa de ruido",
+        "Modo Transparente",
+        "Sonido espacial personalizado",
+        "Resistencia al sudor y salpicaduras"
+      ],
+      "specifications": {
+        "Dimensiones": "30.9 x 21.8 x 24.9 mm",
+        "Peso": "5.3 g por auricular",
+        "Batería": "Hasta 6 horas con ANC activado",
+        "Conectividad": "Bluetooth 5.3",
+        "Colores Disponibles": "Blanco"
+      },
+      "sizes": [
+        "Estándar"
+      ],
+      "colors": [
+        "Blanco"
+      ],
+      "brand": "Apple",
+      "location": "Barcelona",
+      "timeLeft": "",
+      "isFlashSale": false,
+      "isFeatured": false
+    },
+    {
+      "id": "4",
+      "name": "iPad Air M2",
+      "price": 599,
+      "originalPrice": 649,
+      "image": "https://mac-center.com.pe/cdn/shop/files/iPad_Air_13_M2_WiFi_Space_Gray_PDP_Image_Position_1b__COES_04ec16c3-5fa3-4b0c-acf7-9c52735063c1.jpg?v=1720076443&width=823",
+      "images": [
+        "https://mac-center.com.pe/cdn/shop/files/iPad_Air_13_M2_WiFi_Space_Gray_PDP_Image_Position_1b__COES_04ec16c3-5fa3-4b0c-acf7-9c52735063c1.jpg?v=1720076443&width=823",
+        "https://casemotions.pe/wp-content/uploads/2024/06/IPDAIRM2_000ML.jpg",
+        "https://oechsle.vteximg.com.br/arquivos/ids/18428552-1000-1000/imageUrl_3.jpg?v=638579974623730000",
+        "https://www.laptopperu.pe/wp-content/uploads/2024/09/ipad_air_chip_m2-2.webp"
+      ],
+      "rating": 4.6,
+      "reviews": 892,
+      "category": "Tablets",
+      "badge": "Popular",
+      "discount": "8%",
+      "inStock": true,
+      "stockCount": 30,
+      "description": "Potente iPad Air con chip M2 y pantalla Liquid Retina.",
+      "features": [
+        "Pantalla Liquid Retina de 10.9 pulgadas",
+        "Chip M2 con CPU de 8 núcleos",
+        "Cámara frontal Ultra Wide de 12MP",
+        "Soporte para Apple Pencil (2ª generación)",
+        "Conectividad USB-C"
+      ],
+      "specifications": {
+        "Dimensiones": "247.6 x 178.5 x 6.1 mm",
+        "Peso": "461 g",
+        "Batería": "Hasta 10 horas de navegación web",
+        "Sistema Operativo": "iPadOS 17",
+        "Colores Disponibles": "Gris Espacial, Rosa, Azul"
+      },
+      "sizes": [
+        "64GB",
+        "256GB"
+      ],
+      "colors": [
+        "Gris Espacial",
+        "Rosa",
+        "Azul"
+      ],
+      "brand": "Apple",
+      "location": "Madrid",
+      "timeLeft": "2 días",
+      "isFlashSale": true,
+      "isFeatured": false
+    },
+    {
+      "id": "5",
+      "name": "Samsung Galaxy S24",
+      "price": 899,
+      "originalPrice": 999,
+      "image": "https://promart.vteximg.com.br/arquivos/ids/7811929-1000-1000/imageUrl_1.jpg?v=638421481674200000",
+      "images": [
+        "https://promart.vteximg.com.br/arquivos/ids/7811929-1000-1000/imageUrl_1.jpg?v=638421481674200000",
+        "https://doto.vtexassets.com/arquivos/ids/359132/samsung-galaxy-s24-ultra-negro-dotomexico-vista-trasera.jpg?v=638830152171030000",
+        "https://rymportatiles.com.pe/cdn/shop/files/Samsung-Galaxy-S24-Ultra-violeta-4_badc0666-91db-4c90-bba4-c0b90bc39cc9.png?v=1706809031&width=1214",
+        "https://images.samsung.com/pe/smartphones/galaxy-s24-ultra/images/galaxy-s24-ultra-highlights-color-titanium-yellow-back-mo.jpg?imbypass=true"
+      ],
+      "rating": 4.5,
+      "reviews": 1654,
+      "category": "Smartphones",
+      "badge": "Nuevo",
+      "discount": "10%",
+      "inStock": false,
+      "stockCount": 0,
+      "description": "Smartphone Samsung de gama alta con cámara de última generación.",
+      "features": [
+        "Pantalla Dynamic AMOLED 2X de 6.8 pulgadas",
+        "Cámara principal de 200MP",
+        "Procesador Exynos 2200",
+        "Conectividad 5G",
+        "Batería de 5000 mAh"
+      ],
+      "specifications": {
+        "Dimensiones": "158.0 x 76.5 x 8.2 mm",
+        "Peso": "234 g",
+        "Batería": "Hasta 12 horas de navegación web",
+        "Sistema Operativo": "Android 14",
+        "Colores Disponibles": "Negro, Blanco, Azul"
+      },
+      "sizes": [
+        "128GB",
+        "256GB"
+      ],
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Azul"
+      ],
+      "brand": "Samsung",
+      "location": "Sevilla",
+      "timeLeft": "",
+      "isFlashSale": false,
+      "isFeatured": false
+    },
+    {
+      "id": "6",
+      "name": "Sony WH-1000XM5",
+      "price": 349,
+      "originalPrice": 399,
+      "image": "https://www.sony.com.pe/image/6145c1d32e6ac8e63a46c912dc33c5bb?fmt=pjpeg&wid=330&bgcolor=FFFFFF&bgc=FFFFFF",
+      "images": [
+        "https://www.sony.com.pe/image/6145c1d32e6ac8e63a46c912dc33c5bb?fmt=pjpeg&wid=330&bgcolor=FFFFFF&bgc=FFFFFF",
+        "https://media.solotodo.com/media/products/1776707_picture_1688376884.jpg",
+        "https://media.falabella.com/falabellaPE/137819301_01/w=800,h=800,fit=pad",
+        "https://coolboxpe.vtexassets.com/arquivos/ids/277259/WH1000XM5-BMUC_3.jpg?v=638795997486230000"
+      ],
+      "rating": 4.8,
+      "reviews": 2156,
+      "category": "Audio",
+      "badge": "Recomendado",
+      "discount": "13%",
+      "inStock": true,
+      "stockCount": 20,
+      "description": "Auriculares premium con cancelación de ruido líder en la industria.",
+      "features": [
+        "Cancelación de ruido adaptativa",
+        "Hasta 30 horas de batería",
+        "Sonido de alta resolución",
+        "Control táctil y asistente de voz"
+      ],
+      "specifications": {
+        "Dimensiones": "254 x 240 x 64 mm",
+        "Peso": "250 g",
+        "Batería": "Hasta 30 horas con ANC activado",
+        "Conectividad": "Bluetooth 5.2",
+        "Colores Disponibles": "Negro, Blanco, Azul"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Azul"
+      ],
+      "brand": "Sony",
+      "location": "Lima",
+      "timeLeft": "2 días",
+      "isFlashSale": true,
+      "isFeatured": true
+    },
+    {
+      "id": "7",
+      "name": "ROG Phone 9 Pro",
+      "price": 860,
+      "originalPrice": 1200,
+      "image": "https://dlcdnwebimgs.asus.com/gain/8D85BFE0-F7E5-406E-96D7-79D35CB96648",
+      "images": [
+        "https://dlcdnwebimgs.asus.com/gain/8D85BFE0-F7E5-406E-96D7-79D35CB96648",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWdEJrQ3z9FVODvEJs3vlfnI7Ee8Ewl8df2w&s",
+        "https://dlcdnwebimgs.asus.com/files/media/59e044d5-16d0-4b79-ba2e-1d0d878f4dec/v1/features/images/large/1x/kv/phone_right.png"
+      ],
+      "rating": 4.9,
+      "reviews": 4500,
+      "category": "Smartphones",
+      "badge": "Recomendado",
+      "discount": "13%",
+      "inStock": false,
+      "stockCount": 0,
+      "description": "El smartphone gamer más potente del mercado con refrigeración activa.",
+      "features": [
+        "Pantalla AMOLED de 6.78 pulgadas a 165Hz",
+        "Procesador Snapdragon 8+ Gen 1",
+        "Cámara triple de 50MP",
+        "Batería de 6000 mAh con carga rápida de 65W",
+        "Sistema de refrigeración GameCool 6"
+      ],
+      "specifications": {
+        "Dimensiones": "173 x 77 x 10.3 mm",
+        "Peso": "239 g",
+        "Batería": "6000 mAh con carga rápida de 65W",
+        "Sistema Operativo": "Android 12 con ROG UI",
+        "Colores Disponibles": "Negro, Blanco, Azul"
+      },
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Azul"
+      ],
+      "brand": "Asus",
+      "location": "Madrid",
+      "timeLeft": "3 días",
+      "isFlashSale": true,
+      "isFeatured": true
+    },
+    {
+      "id": "8",
+      "name": "Apple Watch Series 9",
+      "price": 399,
+      "originalPrice": 449,
+      "image": "https://promart.vteximg.com.br/arquivos/ids/7544459-1000-1000/image-21cad795878e4dbb8d1cf35c9f4d0eca.jpg?v=638335002489530000",
+      "images": [
+        "https://promart.vteximg.com.br/arquivos/ids/7544459-1000-1000/image-21cad795878e4dbb8d1cf35c9f4d0eca.jpg?v=638335002489530000",
+        "https://oechsle.vteximg.com.br/arquivos/ids/17606126-1000-1000/imageUrl_1.jpg?v=638506636952930000",
+        "https://static-catalog.tiendamia.com/marketplace_manager_service/production/product_49bd2a5b_mirakl_image_1_large.jpg"
+      ],
+      "rating": 4.7,
+      "reviews": 2980,
+      "category": "Wearables",
+      "badge": "Nuevo",
+      "discount": "11%",
+      "inStock": true,
+      "stockCount": 50,
+      "description": "El reloj inteligente con pantalla más brillante y nuevos gestos.",
+      "features": [
+        "Pantalla Retina siempre activa",
+        "Chip S9 SiP con Neural Engine",
+        "Seguimiento de salud avanzado",
+        "Resistencia al agua hasta 50 metros",
+        "Conectividad GPS y LTE"
+      ],
+      "specifications": {
+        "Dimensiones": "44 x 38 x 10.7 mm",
+        "Peso": "36.5 g",
+        "Batería": "Hasta 18 horas de uso",
+        "Sistema Operativo": "watchOS 10",
+        "Colores Disponibles": "Aluminio Plata, Aluminio Rosa, Aluminio Azul"
+      },
+      "sizes": [
+        "41mm",
+        "45mm"
+      ],
+      "colors": [
+        "Aluminio Plata",
+        "Aluminio Rosa",
+        "Aluminio Azul"
+      ],
+      "brand": "Apple",
+      "location": "Valencia",
+      "timeLeft": "2 días",
+      "isFlashSale": true,
+      "isFeatured": true
+    },
+    {
+      "id": "9",
+      "name": "PlayStation 5",
+      "price": 499,
+      "originalPrice": 549,
+      "image": "https://promart.vteximg.com.br/arquivos/ids/8044693-1000-1000/image-32d0c4db606644609aa46f5ebda8a1ac.jpg?v=638559388229800000",
+      "images": [
+        "https://promart.vteximg.com.br/arquivos/ids/8044693-1000-1000/image-32d0c4db606644609aa46f5ebda8a1ac.jpg?v=638559388229800000",
+        "https://de2kqc9pq55cj.cloudfront.net/fit-in/500x500/filters:fill(FFFFFF):quality(90):format(webp)/_img_productos/consola-ps5-slim-standard-oficial-2-juegos-foto5-.jpg",
+        "https://pesonyb2c.vtexassets.com/arquivos/ids/224928/711719595700_002.jpg?v=638660540952570000"
+      ],
+      "rating": 4.9,
+      "reviews": 8000,
+      "category": "Gaming",
+      "badge": "Bestseller",
+      "discount": "9%",
+      "inStock": false,
+      "stockCount": 0,
+      "description": "La consola más potente de Sony para juegos en 4K.",
+      "features": [
+        "Procesador AMD Ryzen Zen 2",
+        "Gráficos AMD RDNA 2",
+        "Hasta 120 fps en juegos compatibles",
+        "Almacenamiento SSD de 825GB",
+        "Compatibilidad con retroalimentación háptica"
+      ],
+      "specifications": {
+        "Dimensiones": "390 x 260 x 104 mm",
+        "Peso": "4.5 kg",
+        "Batería": "No aplica",
+        "Sistema Operativo": "PlayStation OS",
+        "Colores Disponibles": "Blanco, Negro"
+      },
+      "sizes": [
+        "Estándar"
+      ],
+      "colors": [
+        "Blanco",
+        "Negro"
+      ],
+      "brand": "Sony",
+      "location": "Lima",
+      "timeLeft": "2 días",
+      "isFlashSale": true,
+      "isFeatured": true
+    },
+    {
+      "id": "10",
+      "name": "Xbox Series X",
+      "price": 479,
+      "originalPrice": 529,
+      "image": "https://oechsle.vteximg.com.br/arquivos/ids/19769374/imageUrl_1.jpg?v=638672468091570000",
+      "images": [
+        "https://oechsle.vteximg.com.br/arquivos/ids/19769374/imageUrl_1.jpg?v=638672468091570000",
+        "https://i5.walmartimages.com/seo/Microsoft-Xbox-Series-X-Halo-Infinite-Limited-Edition-Bundle-game-console-4K-HDR-1-TB-SSD-Halo-Infinite_f58ccdc6-f1d8-43a8-89f6-1219fb0c58ba.a17f5b76ec6c3ff98b9ecb0415cc92db.jpeg",
+        "https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2020/11/xbox-series-x-2126721.jpg?tf=3840x"
+      ],
+      "rating": 4.8,
+      "reviews": 6400,
+      "category": "Gaming",
+      "badge": "Popular",
+      "discount": "10%",
+      "inStock": true,
+      "stockCount": 10,
+      "description": "Consola de nueva generación con potencia y velocidad incomparables.",
+      "features": [
+        "Procesador AMD Zen 2",
+        "Gráficos AMD RDNA 2",
+        "Hasta 120 fps en juegos compatibles",
+        "Almacenamiento SSD de 1TB",
+        "Compatibilidad con retroalimentación háptica"
+      ],
+      "specifications": {
+        "Dimensiones": "301 x 151 x 151 mm",
+        "Peso": "4.45 kg",
+        "Batería": "No aplica",
+        "Sistema Operativo": "Xbox OS",
+        "Colores Disponibles": "Negro, Blanco"
+      },
+      "sizes": [
+        "Estándar"
+      ],
+      "colors": [
+        "Negro",
+        "Blanco"
+      ],
+      "brand": "Microsoft",
+      "location": "Barcelona",
+      "timeLeft": "1 día",
+      "isFlashSale": true,
+      "isFeatured": true
+    },
+    {
+      "id": "11",
+      "name": "Logitech MX Master 3S",
+      "price": 99,
+      "originalPrice": 119,
+      "image": "https://media.falabella.com/falabellaPE/119550963_01/w=1500,h=1500,fit=pad",
+      "images": [
+        "https://media.falabella.com/falabellaPE/119550963_01/w=1500,h=1500,fit=pad",
+        "https://progamer.pe/cdn/shop/products/MXMASTER3S.png?v=1668271927",
+        "https://pamas.com.pe/wp-content/uploads/2023/06/mx-master-3s-blanco-4.jpg"
+      ],
+      "rating": 4.7,
+      "reviews": 1800,
+      "category": "Accesorios",
+      "badge": "Recomendado",
+      "discount": "17%",
+      "inStock": true,
+      "stockCount": 50,
+      "description": "Ratón ergonómico con desplazamiento magnético y sensor de alta precisión.",
+      "features": [
+        "Sensor Darkfield de 4000 DPI",
+        "Desplazamiento electromagnético MagSpeed",
+        "Conectividad Bluetooth y USB-C",
+        "Hasta 70 días de batería con una carga completa"
+      ],
+      "specifications": {
+        "Dimensiones": "124.9 x 84.3 x 51 mm",
+        "Peso": "141 g",
+        "Batería": "500 mAh con carga rápida",
+        "Conectividad": "Bluetooth 5.0, USB-C",
+        "Colores Disponibles": "Gris Espacial, Blanco"
+      },
+      "sizes": [
+        "Estándar"
+      ],
+      "colors": [
+        "Gris Espacial",
+        "Blanco"
+      ],
+      "brand": "Logitech",
+      "location": "Lima",
+      "timeLeft": "3 días",
+      "isFlashSale": true,
+      "isFeatured": false
+    },
+    {
+      "id": "12",
+      "name": "Kindle Paperwhite",
+      "price": 129,
+      "originalPrice": 149,
+      "image": "https://unaluka.com/cdn/shop/files/resizedImg_1000x1000_1_696e5d19-3fb4-467f-a59e-4d0406135090.jpg?v=1745418719",
+      "images": [
+        "https://unaluka.com/cdn/shop/files/resizedImg_1000x1000_1_696e5d19-3fb4-467f-a59e-4d0406135090.jpg?v=1745418719",
+        "https://m.media-amazon.com/images/I/51oyBsic2YL._UF1000,1000_QL80_.jpg",
+        "https://techgage.com/wp-content/uploads/2015/06/Amazon-Kindle-Paperwhite-2015-Overview-680x563.jpg"
+      ],
+      "rating": 4.8,
+      "reviews": 4000,
+      "category": "Lectura",
+      "badge": "Top Ventas",
+      "discount": "13%",
+      "inStock": false,
+      "stockCount": 0,
+      "description": "E-reader con pantalla de alta resolución y luz ajustable para leer sin reflejos.",
+      "features": [
+        "Pantalla de 6.8 pulgadas con luz cálida",
+        "Almacenamiento de 8GB",
+        "Batería de larga duración",
+        "Resistente al agua (IPX8)"
+      ],
+      "specifications": {
+        "Dimensiones": "174 x 125 x 8.1 mm",
+        "Peso": "205 g",
+        "Batería": "No aplica",
+        "Sistema Operativo": "Kindle OS",
+        "Colores Disponibles": "Negro, Blanco"
+      },
+      "sizes": [
+        "Estándar"
+      ],
+      "colors": [
+        "Negro",
+        "Blanco"
+      ],
+      "brand": "Amazon",
+      "location": "Madrid",
+      "timeLeft": "",
+      "isFlashSale": false,
+      "isFeatured": true
+    },
+    {
+      "id": "13",
+      "name": "GoPro HERO12 Black",
+      "price": 399,
+      "originalPrice": 429,
+      "image": "https://gopro.pe/wp-content/uploads/2023/09/02-pdp-h12b-gallery-1024-300x300.png",
+      "images": [
+        "https://gopro.pe/wp-content/uploads/2023/09/02-pdp-h12b-gallery-1024-300x300.png",
+        "https://promart.vteximg.com.br/arquivos/ids/8774097-1000-1000/imageUrl_1.jpg?v=638799500320500000",
+        "https://smartmoveperu.com/wp-content/uploads/2023/10/GoPro-Hero-12-Black-P6.jpg"
+      ],
+      "rating": 4.8,
+      "reviews": 1100,
+      "category": "Cámaras",
+      "badge": "Nuevo",
+      "discount": "7%",
+      "inStock": true,
+      "stockCount": 15,
+      "description": "Cámara de acción con estabilización HyperSmooth y grabación 5.3K.",
+      "features": [
+        "Grabación en 5.3K a 60 fps",
+        "Estabilización HyperSmooth 6.0",
+        "Resistente al agua hasta 10 metros",
+        "Pantalla táctil trasera de 2.27 pulgadas"
+      ],
+      "specifications": {
+        "Dimensiones": "71 x 55 x 33 mm",
+        "Peso": "153 g",
+        "Batería": "1720 mAh con carga rápida",
+        "Sistema Operativo": "GoPro OS",
+        "Colores Disponibles": "Negro, Blanco"
+      },
+      "sizes": [
+        "Estándar"
+      ],
+      "colors": [
+        "Negro",
+        "Blanco"
+      ],
+      "brand": "GoPro",
+      "location": "Cusco",
+      "timeLeft": "2 días",
+      "isFlashSale": true,
+      "isFeatured": true
+    },
+    {
+      "id": "14",
+      "name": "Samsung Galaxy Tab S9",
+      "price": 749,
+      "originalPrice": 849,
+      "image": "https://promart.vteximg.com.br/arquivos/ids/7419322-1000-1000/image-5076cb6623fd4d5889bf75f830aafaf6.jpg?v=638272736658100000",
+      "images": [
+        "https://promart.vteximg.com.br/arquivos/ids/7419322-1000-1000/image-5076cb6623fd4d5889bf75f830aafaf6.jpg?v=638272736658100000",
+        "https://oechsle.vteximg.com.br/arquivos/ids/16366976/image-0.jpg?v=638315913096200000",
+        "https://images.samsung.com/pe/galaxy-tab-s9/feature/galaxy-tab-s9-display-startframe-mo.jpg"
+      ],
+      "rating": 4.7,
+      "reviews": 1230,
+      "category": "Tablets",
+      "badge": "Nuevo",
+      "discount": "12%",
+      "inStock": true,
+      "stockCount": 25,
+      "description": "Tablet premium con pantalla AMOLED y procesador Snapdragon.",
+      "features": [
+        "Pantalla AMOLED de 11 pulgadas",
+        "Procesador Snapdragon 8 Gen 2",
+        "Cámara trasera de 13MP",
+        "Batería de 8000 mAh con carga rápida",
+        "Soporte para S Pen"
+      ],
+      "specifications": {
+        "Dimensiones": "213.4 x 155.7 x 5.7 mm",
+        "Peso": "498 g",
+        "Batería": "8000 mAh con carga rápida",
+        "Sistema Operativo": "Android 14",
+        "Colores Disponibles": "Negro, Gris, Azul"
+      },
+      "sizes": [
+        "Estándar"
+      ],
+      "colors": [
+        "Negro",
+        "Gris",
+        "Azul"
+      ],
+      "brand": "Samsung",
+      "location": "Valencia",
+      "timeLeft": "1 día",
+      "isFlashSale": false,
+      "isFeatured": true
+    },
+    {
+      "id": "15",
+      "name": "Alienware m18 R2",
+      "price": 2899,
+      "originalPrice": 3199,
+      "image": "https://rymportatiles.com.pe/cdn/shop/files/DELL-Alienware-M18-R2-1.png?v=1735255384&width=1214",
+      "images": [
+        "https://rymportatiles.com.pe/cdn/shop/files/DELL-Alienware-M18-R2-1.png?v=1735255384&width=1214",
+        "https://i5.walmartimages.com/seo/Dell-Alienware-m18-R2-18-32GB-1GB-SSD-Core-i9-14900HX-2-20GHz-WIN11H-Dark-Metallic-Moon_f7bbde8c-92cb-408f-bfa8-96200296aa58.83992d0b1dd6fa7883ca9af0a9b20ba6.jpeg",
+        "https://www.acomputerservice.com.pe/7574-home_default/notebook-gaming-dell-alienware-m18-r2-18-qhd-165hz-i9-14900hx-41ghz-128gb-4tb-ssd-nvidia-geforce-rtx-4090-16gb-gddr6.jpg"
+      ],
+      "rating": 4.9,
+      "reviews": 980,
+      "category": "Laptops",
+      "badge": "Gamer",
+      "discount": "9%",
+      "inStock": false,
+      "stockCount": 0,
+      "description": "Laptop gamer de alto rendimiento con pantalla de 18 pulgadas y GPU RTX.",
+      "features": [
+        "Pantalla QHD+ de 18 pulgadas a 165Hz",
+        "Procesador Intel Core i9-14900HX",
+        "GPU NVIDIA GeForce RTX 4090",
+        "Hasta 128GB de RAM DDR5",
+        "Almacenamiento SSD de 4TB"
+      ],
+      "specifications": {
+        "Dimensiones": "410 x 330 x 30 mm",
+        "Peso": "4.5 kg",
+        "Batería": "99Whr con carga rápida",
+        "Sistema Operativo": "Windows 11 Home",
+        "Colores Disponibles": "Gris Espacial"
+      },
+      "sizes": [
+        "Estándar"
+      ],
+      "colors": [
+        "Gris Espacial"
+      ],
+      "brand": "Dell",
+      "location": "Lima",
+      "timeLeft": "",
+      "isFlashSale": false,
+      "isFeatured": true
+    },
+    {
+      "id": "16",
+      "name": "JBL Flip 6",
+      "price": 119,
+      "originalPrice": 139,
+      "image": "https://ofertec.pe/cdn/shop/files/FLIP6_camu_1.jpg?v=1728603346&width=1946",
+      "images": [
+        "https://ofertec.pe/cdn/shop/files/FLIP6_camu_1.jpg?v=1728603346&width=1946",
+        "https://mac-center.com.pe/cdn/shop/products/1648548020_IMG_1723228.jpg?v=1669655117",
+        "https://mercury.vtexassets.com/arquivos/ids/19168432-800-800?v=638651125966730000&width=800&height=800&aspect=true"
+      ],
+      "rating": 4.6,
+      "reviews": 3200,
+      "category": "Audio",
+      "badge": "Oferta",
+      "discount": "14%",
+      "inStock": true,
+      "stockCount": 40,
+      "description": "Altavoz portátil resistente al agua con sonido JBL Original Pro.",
+      "features": [
+        "Sonido JBL Original Pro",
+        "Hasta 12 horas de reproducción",
+        "Resistente al agua IP67",
+        "Conectividad Bluetooth 5.1",
+        "Diseño portátil y ligero"
+      ],
+      "specifications": {
+        "Dimensiones": "175 x 70 x 72 mm",
+        "Peso": "550 g",
+        "Batería": "4800 mAh con carga rápida",
+        "Conectividad": "Bluetooth 5.1, USB-C",
+        "Colores Disponibles": "Negro, Azul, Rojo, Camuflaje"
+      },
+      "sizes": [
+        "Estándar"
+      ],
+      "colors": [
+        "Negro",
+        "Azul",
+        "Rojo",
+        "Camuflaje"
+      ],
+      "brand": "JBL",
+      "location": "Arequipa",
+      "timeLeft": "2 días",
+      "isFlashSale": true,
+      "isFeatured": false
+    },
+    {
+      "id": "17",
+      "name": "Nintendo Switch OLED",
+      "price": 349,
+      "originalPrice": 399,
+      "image": "https://oechsle.vteximg.com.br/arquivos/ids/5805192/image-97ca224507044d48b59b5322c1409620.jpg?v=637720790577000000",
+      "images": [
+        "https://oechsle.vteximg.com.br/arquivos/ids/5805192/image-97ca224507044d48b59b5322c1409620.jpg?v=637720790577000000",
+        "https://mercury.vtexassets.com/arquivos/ids/16554771-800-800?v=638440018340100000&width=800&height=800&aspect=true",
+        "https://claroperupoc.vtexassets.com/arquivos/ids/2066012/image-161e9d694b5242468c00f7ee183f2a2a.jpg?v=638760976101200000"
+      ],
+      "rating": 4.9,
+      "reviews": 9000,
+      "category": "Gaming",
+      "badge": "Popular",
+      "discount": "12%",
+      "inStock": true,
+      "stockCount": 30,
+      "description": "Consola híbrida con pantalla OLED de 7 pulgadas para juegos en casa y portátil.",
+      "features": [
+        "Pantalla OLED de 7 pulgadas",
+        "Almacenamiento interno de 64GB",
+        "Soporte para juegos en modo portátil y TV",
+        "Conectividad Wi-Fi y Bluetooth",
+        "Batería de larga duración"
+      ],
+      "specifications": {
+        "Dimensiones": "102 x 242 x 13.9 mm",
+        "Peso": "420 g",
+        "Batería": "4310 mAh con carga USB-C",
+        "Sistema Operativo": "Nintendo Switch OS",
+        "Colores Disponibles": "Blanco, Negro"
+      },
+      "sizes": [
+        "Estándar"
+      ],
+      "colors": [
+        "Blanco",
+        "Negro"
+      ],
+      "brand": "Nintendo",
+      "location": "Madrid",
+      "timeLeft": "3 días",
+      "isFlashSale": true,
+      "isFeatured": true
+    },
+    {
+      "id": "18",
+      "name": "Dell XPS 13 Plus",
+      "price": 1499,
+      "originalPrice": 1699,
+      "image": "https://www.ubuy.pe/productimg/?image=aHR0cHM6Ly9tLm1lZGlhLWFtYXpvbi5jb20vaW1hZ2VzL0kvNDFsMm8wdFRUeEwuX1NTNDAwXy5qcGc.jpg",
+      "images": [
+        "https://www.ubuy.pe/productimg/?image=aHR0cHM6Ly9tLm1lZGlhLWFtYXpvbi5jb20vaW1hZ2VzL0kvNDFsMm8wdFRUeEwuX1NTNDAwXy5qcGc.jpg",
+        "https://m.media-amazon.com/images/I/811kNtJGJrL._AC_UF894,1000_QL80_DpWeblab_.jpg",
+        "https://www.notebookcheck.org/fileadmin/Notebooks/News/_nc3/qPVnzr8umKIJxQy8z7Cc4C0Gg9jv5TXipHRZnxuyUsU96G8LvU91KS44Yn_eLF1sOspiO8QwScBsPb_fQboBUWefxE39vTwyFttpjaE8YithcCdhVBnQNSVAVz_aseo2hD1Sbbhy4gq8XbSsjVb7ZYY76.jpg"
+      ],
+      "rating": 4.8,
+      "reviews": 870,
+      "category": "Laptops",
+      "badge": "Recomendado",
+      "discount": "11%",
+      "inStock": false,
+      "stockCount": 0,
+      "description": "Ultrabook con diseño minimalista y rendimiento excepcional para productividad.",
+      "features": [
+        "Pantalla InfinityEdge de 13.4 pulgadas",
+        "Procesador Intel Core i7-1355U",
+        "Hasta 32GB de RAM LPDDR5",
+        "Almacenamiento SSD de 1TB",
+        "Teclado táctil y touchpad de vidrio"
+      ],
+      "specifications": {
+        "Dimensiones": "295 x 199 x 14.8 mm",
+        "Peso": "1.2 kg",
+        "Batería": "54Whr con carga rápida",
+        "Sistema Operativo": "Windows 11 Home",
+        "Colores Disponibles": "Plata, Negro"
+      },
+      "sizes": [
+        "Estándar"
+      ],
+      "colors": [
+        "Plata",
+        "Negro"
+      ],
+      "brand": "Dell",
+      "location": "Barcelona",
+      "timeLeft": "",
+      "isFlashSale": false,
+      "isFeatured": true
+    },
+    {
+      "id": "19",
+      "name": "Canon EOS R50",
+      "price": 899,
+      "originalPrice": 999,
+      "image": "https://lenz.pe/cdn/shop/files/Camara-Mirrorless-EOS-R50-Lente-RF-S-18-45mm-f4_5-6_3-IS-STM.jpg?v=1707717382&width=2048",
+      "images": [
+        "https://lenz.pe/cdn/shop/files/Camara-Mirrorless-EOS-R50-Lente-RF-S-18-45mm-f4_5-6_3-IS-STM.jpg?v=1707717382&width=2048",
+        "https://vasilperu.com/wp-content/uploads/2024/12/CANON-EOS-R50-18-45mm-IS-STM-ki.jpg",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7OjXHr1P8VB5VF_4yz6HhMUf5s8SpzSv2kA&s"
+      ],
+      "rating": 4.7,
+      "reviews": 620,
+      "category": "Cámaras",
+      "badge": "Nuevo",
+      "discount": "10%",
+      "inStock": true,
+      "stockCount": 20,
+      "description": "Cámara mirrorless compacta con grabación 4K y enfoque rápido.",
+      "features": [
+        "Sensor APS-C de 24.1MP",
+        "Grabación de video 4K a 30 fps",
+        "Enfoque automático Dual Pixel CMOS AF",
+        "Pantalla táctil abatible de 3 pulgadas",
+        "Conectividad Wi-Fi y Bluetooth"
+      ],
+      "specifications": {
+        "Dimensiones": "116.3 x 88.1 x 58.7 mm",
+        "Peso": "375 g",
+        "Batería": "1040 mAh con carga USB-C",
+        "Sistema Operativo": "Canon OS",
+        "Colores Disponibles": "Negro, Plata"
+      },
+      "sizes": [
+        "Estándar"
+      ],
+      "colors": [
+        "Negro",
+        "Plata"
+      ],
+      "brand": "Canon",
+      "location": "Lima",
+      "timeLeft": "1 día",
+      "isFlashSale": true,
+      "isFeatured": true
+    },
+    {
+      "id": "20",
+      "name": "Anker PowerCore 20,000mAh",
+      "price": 49,
+      "originalPrice": 69,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR35Wf02a5SmYwFsd_DCX9rGoAC_VW6C8KOvQ&sg",
+      "images": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR35Wf02a5SmYwFsd_DCX9rGoAC_VW6C8KOvQ&sg",
+        "https://m.media-amazon.com/images/I/61oTbNkaVyL._AC_SL1500_.jpg",
+        "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/71eWPvW-zYL-transformed.png?v=1731399790"
+      ],
+      "rating": 4.6,
+      "reviews": 5200,
+      "category": "Accesorios",
+      "badge": "Top Ventas",
+      "discount": "29%",
+      "inStock": false,
+      "stockCount": 0,
+      "description": "Batería externa de alta capacidad con carga rápida para varios dispositivos.",
+      "features": [
+        "Capacidad de 20,000mAh",
+        "Carga rápida PowerIQ y VoltageBoost",
+        "Compatibilidad con USB-C y USB-A",
+        "Diseño compacto y ligero"
+      ],
+      "specifications": {
+        "Dimensiones": "160 x 80 x 22 mm",
+        "Peso": "400 g",
+        "Batería": "20,000mAh con carga rápida",
+        "Conectividad": "USB-C, USB-A",
+        "Colores Disponibles": "Negro, Azul"
+      },
+      "sizes": [
+        "Estándar"
+      ],
+      "colors": [
+        "Negro",
+        "Azul"
+      ],
+      "brand": "Anker",
+      "location": "Cusco",
+      "timeLeft": "",
+      "isFlashSale": false,
+      "isFeatured": true
+    },
+    {
+      "id": "21",
+      "name": "Huawei Watch GT 4",
+      "price": 269,
+      "originalPrice": 299,
+      "image": "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-gt4/watch-gt4-g/images/sec1/huawei-watch-gt4.jpg",
+      "images": [
+        "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-gt4/watch-gt4-g/images/sec1/huawei-watch-gt4.jpg",
+        "https://media.falabella.com/falabellaPE/124499120_01/w=800,h=800,fit=pad",
+        "https://consumer.huawei.com/dam/content/dam/huawei-cbg-site/common/mkt/pdp/wearables/watch-gt4/watch-gt4/list/41mm-white.png"
+      ],
+      "rating": 4.7,
+      "reviews": 1330,
+      "category": "Wearables",
+      "badge": "Nuevo",
+      "discount": "10%",
+      "inStock": true,
+      "stockCount": 30,
+      "description": "Smartwatch con batería de larga duración y monitoreo completo de salud.",
+      "features": [
+        "Pantalla AMOLED de 1.43 pulgadas",
+        "Batería de hasta 14 días de duración",
+        "Monitoreo de salud 24/7",
+        "Resistencia al agua hasta 50 metros",
+        "Conectividad Bluetooth y GPS"
+      ],
+      "specifications": {
+        "Dimensiones": "46.5 x 46.5 x 10.6 mm",
+        "Peso": "44 g",
+        "Batería": "530 mAh con carga rápida",
+        "Sistema Operativo": "HarmonyOS",
+        "Colores Disponibles": "Negro, Blanco, Azul"
+      },
+      "sizes": [
+        "41 mm",
+        "44 mm"
+      ],
+      "colors": [
+        "Negro",
+        "Blanco",
+        "Azul"
+      ],
+      "brand": "Huawei",
+      "location": "Madrid",
+      "timeLeft": "2 días",
+      "isFlashSale": true,
+      "isFeatured": true
+    },
+    {
+      "id": "22",
+      "name": "HP OMEN 16",
+      "price": 1799,
+      "originalPrice": 1999,
+      "image": "https://todotec.com.pe/cdn/shop/files/OMEN_16-wd0012la_5.png?v=1728079275&width=2250",
+      "images": [
+        "https://todotec.com.pe/cdn/shop/files/OMEN_16-wd0012la_5.png?v=1728079275&width=2250",
+        "https://www.magitech.pe/media/catalog/product/cache/1/image/600x/040ec09b1e35df139433887a97daa66f/o/m/omen-4_3_1.jpg",
+        "https://rimage.ripley.com.pe/home.ripley/Attachment/WOP/1/2004284830528/image1-2004284830528.jpg"
+      ],
+      "rating": 4.8,
+      "reviews": 750,
+      "category": "Laptops",
+      "badge": "Gamer",
+      "discount": "10%",
+      "inStock": true,
+      "stockCount": 20,
+      "description": "Laptop gamer con alto rendimiento y pantalla de alta tasa de refresco.",
+      "features": [
+        "Pantalla de 16.1 pulgadas a 144Hz",
+        "Procesador Intel Core i7-13700H",
+        "GPU NVIDIA GeForce RTX 4060",
+        "Hasta 32GB de RAM DDR5",
+        "Almacenamiento SSD de 1TB"
+      ],
+      "specifications": {
+        "Dimensiones": "360 x 260 x 25 mm",
+        "Peso": "2.5 kg",
+        "Batería": "70Whr con carga rápida",
+        "Sistema Operativo": "Windows 11 Home",
+        "Colores Disponibles": "Negro, Gris"
+      },
+      "sizes": [
+        "16.1 pulgadas"
+      ],
+      "colors": [
+        "Negro",
+        "Gris"
+      ],
+      "brand": "HP",
+      "location": "Lima",
+      "timeLeft": "3 días",
+      "isFlashSale": true,
+      "isFeatured": true
+    },
+    {
+      "id": "23",
+      "name": "Razer BlackWidow V4 Pro",
+      "price": 229,
+      "originalPrice": 249,
+      "image": "https://promart.vteximg.com.br/arquivos/ids/7927824-1000-1000/imageUrl_1.jpg?v=638484688529400000",
+      "images": [
+        "https://promart.vteximg.com.br/arquivos/ids/7927824-1000-1000/imageUrl_1.jpg?v=638484688529400000",
+        "https://phantom.pe/media/catalog/product/cache/c58c05327f55128aefac5642661cf3d1/r/a/razer_blackwidow_v4_pro_switch_green_teclado_8_.jpg",
+        "https://www.mmstoreperu.com/cdn/shop/files/TECLADO_RAZER_BLACKWIDOW_V4_PRO___MECANICO___INGLES___SW-YELLOW___RGB___NEGRO_1000x.png?v=1743031313"
+      ],
+      "rating": 4.8,
+      "reviews": 520,
+      "category": "Accesorios",
+      "badge": "Nuevo",
+      "discount": "8%",
+      "inStock": false,
+      "stockCount": 0,
+      "description": "Teclado mecánico premium con retroiluminación RGB y teclas macro.",
+      "features": [
+        "Retroiluminación RGB personalizable",
+        "Teclas mecánicas de alta precisión",
+        "Reposamuñecas ergonómico",
+        "Software Razer Synapse para personalización"
+      ],
+      "specifications": {
+        "Dimensiones": "448 x 210 x 40 mm",
+        "Peso": "1.2 kg",
+        "Conectividad": "USB-C, USB-A",
+        "Compatibilidad": "Windows, macOS"
+      },
+      "sizes": [
+        "Tamaño completo"
+      ],
+      "colors": [
+        "Negro",
+        "Gris"
+      ],
+      "brand": "Razer",
+      "location": "Barcelona",
+      "timeLeft": "",
+      "isFlashSale": false,
+      "isFeatured": false
+    },
+    {
+      "id": "24",
+      "name": "Bose QuietComfort 45",
+      "price": 329,
+      "originalPrice": 379,
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7NKH9aEXGw9ZnOMoqwUgzNg_CWdu3H-vu-Q&s",
+      "images": [
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7NKH9aEXGw9ZnOMoqwUgzNg_CWdu3H-vu-Q&s",
+        "https://realplaza.vtexassets.com/arquivos/ids/31640636/imageUrl_1.jpg?v=638108894295430000",
+        "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtin5uTfUyPTh649ulHk9EPgTlYME5A6q5Jg&s"
+      ],
+      "rating": 4.8,
+      "reviews": 1400,
+      "category": "Audio",
+      "badge": "Recomendado",
+      "discount": "13%",
+      "inStock": true,
+      "stockCount": 15,
+      "description": "Auriculares inalámbricos con cancelación de ruido y sonido envolvente.",
+      "features": [
+        "Cancelación activa de ruido",
+        "Hasta 24 horas de reproducción",
+        "Conectividad Bluetooth 5.1",
+        "Compatibilidad con asistentes de voz"
+      ],
+      "specifications": {
+        "Dimensiones": "180 x 80 x 50 mm",
+        "Peso": "310 g",
+        "Batería": "24 horas con carga rápida",
+        "Conectividad": "Bluetooth 5.1, USB-C",
+        "Colores Disponibles": "Negro, Blanco"
+      },
+      "sizes": [
+        "Tamaño único"
+      ],
+      "colors": [
+        "Negro",
+        "Blanco"
+      ],
+      "brand": "Bose",
+      "location": "Madrid",
+      "timeLeft": "1 día",
+      "isFlashSale": true,
+      "isFeatured": true
+    },
+    {
+      "id": "25",
+      "name": "Acer Nitro VG271 Monitor",
+      "price": 229,
+      "originalPrice": 269,
+      "image": "https://m.media-amazon.com/images/I/81DJ-HL3HzL.jpg",
+      "images": [
+        "https://m.media-amazon.com/images/I/81DJ-HL3HzL.jpg",
+        "https://plazavea.vteximg.com.br/arquivos/ids/31020292-418-418/null.jpg",
+        "https://m.media-amazon.com/images/S/aplus-media/vc/5a3b57fa-ba11-454e-9fa7-c8b313f274ac.__CR0,0,300,300_PT0_SX300_V1___.jpg"
+      ],
+      "rating": 4.7,
+      "reviews": 630,
+      "category": "Gaming",
+      "badge": "Popular",
+      "discount": "15%",
+      "inStock": true,
+      "stockCount": 20,
+      "description": "Monitor gamer con panel IPS, 144Hz y tiempo de respuesta de 1ms.",
+      "features": [
+        "Panel IPS de 27 pulgadas",
+        "Tasa de refresco de 144Hz",
+        "Tiempo de respuesta de 1ms",
+        "Resolución Full HD (1920x1080)",
+        "Compatibilidad con FreeSync"
+      ],
+      "specifications": {
+        "Dimensiones": "612 x 458 x 210 mm",
+        "Peso": "4.2 kg",
+        "Batería": "No aplica",
+        "Conectividad": "HDMI, DisplayPort, USB",
+        "Colores Disponibles": "Negro, Gris"
+      },
+      "sizes": [
+        "Tamaño único"
+      ],
+      "colors": [
+        "Negro",
+        "Gris"
+      ],
+      "brand": "Acer",
+      "location": "Lima",
+      "timeLeft": "2 días",
+      "isFlashSale": true,
+      "isFeatured": true
+    },
+    {
+      "id": "26",
+      "name": "AUDIFONO RAZER BLACKSHARK V2 X",
+      "price": 250,
+      "originalPrice": 300,
+      "image": "https://www.mmstoreperu.com/cdn/shop/products/iil-233061-642421_1000x.png?v=1689177520",
+      "images": [
+        "https://www.mmstoreperu.com/cdn/shop/files/AUDIFONO-RAZER-BLACKSHARK-V2-X-_-3.5MM-_-7.1-_-NEGRO_1000x.png?v=1689177403",
+        "https://www.lacuracao.pe/media/catalog/product/r/z/rz04-03240100-1.jpg?quality=80&bg-color=255"
+      ],
+      "rating": 4.9,
+      "reviews": 1500,
+      "category": "Audio",
+      "badge": "Nuevo",
+      "discount": "20",
+      "inStock": true,
+      "stockCount": 25,
+      "description": "Producto de buena calidad para las personas que quieren otro nivel de audio",
+      "features": [
+        "Buena calidad",
+        "Resistente al agua",
+        "audio de alta calidad"
+      ],
+      "specifications": {
+        "Dimensiones": "3.5mm",
+        "Peso": "240 gramos",
+        "Batería": "No tiene",
+        "Conectividad": "mediante Jack",
+        "Colores Disponibles": "negro, rosa"
+      },
+      "sizes": [],
+      "colors": [
+        "negro",
+        "rosa"
+      ],
+      "brand": "Razer",
+      "location": "Lima",
+      "timeLeft": "3",
+      "isFlashSale": false,
+      "isFeatured": false
+    }
+  ],
+  "Carrito": [
+    {
+      "id": "4-rubi",
+      "productId": "4",
+      "userId": "rubi",
+      "name": "iPad Air M2",
+      "price": 599,
+      "quantity": 1,
+      "image": "https://mac-center.com.pe/cdn/shop/files/iPad_Air_13_M2_WiFi_Space_Gray_PDP_Image_Position_1b__COES_04ec16c3-5fa3-4b0c-acf7-9c52735063c1.jpg?v=1720076443&width=823"
+    },
+    {
+      "id": "2-anthony",
+      "productId": "2",
+      "userId": "anthony",
+      "name": "MacBook Pro M3",
+      "price": 1999,
+      "quantity": 1,
+      "image": "https://bexo.com.pe/cdn/shop/files/silver.jpg?v=1705681520&width=1500"
+    }
+  ],
+  "reporte": [
+    {
+      "id": "1",
+      "nombre": "anthony",
+      "correo": "admin@tienda.com",
+      "asunto": "Problema con el pedido",
+      "prioridad": "media",
+      "mensaje": "hola, tengo problemas con el pedido de envio"
+    },
+    {
+      "id": "1752968787077",
+      "nombre": "anthony",
+      "correo": "anthony@gmail.com",
+      "asunto": "a saber",
+      "prioridad": "low",
+      "mensaje": "daarick"
+    },
+    {
+      "id": "1752969020887",
+      "nombre": "daarick",
+      "correo": "daarick@gmail.com",
+      "asunto": "daarick",
+      "prioridad": "medium",
+      "mensaje": "daarick"
+    }
+  ]
+}

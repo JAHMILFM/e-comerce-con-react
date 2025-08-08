@@ -1,0 +1,541 @@
+/* PageSoport.module.css */
+
+.container {
+  min-height: 100vh;
+  background: white;
+  padding: 2rem 1rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.headerSection {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.mainTitle {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #1f2937;
+  margin: 0 0 0.5rem 0;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #6b7280;
+  margin: 0 0 2rem 0;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.searchContainer {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.searchBox {
+  position: relative;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 1rem 1rem 1rem 3rem;
+  border-radius: 12px;
+  border: 2px solid #e5e7eb;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s;
+  background: white;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.quickActionsSection,
+.categoriesSection,
+.faqSection,
+.ticketsSection,
+.contactSection,
+.resourcesSection {
+  background: rgb(253, 241, 215);
+  border-radius: 20px;
+  padding: 2rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.sectionTitle {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1f2937;
+  margin: 0 0 1.5rem 0;
+}
+
+.quickActionsGrid,
+.categoriesGrid,
+.resourcesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Adjusted for categories and resources later */
+  gap: 1rem;
+}
+
+/* Specific adjustments for categories grid */
+.categoriesGrid {
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+.quickActionCard,
+.categoryCard,
+.resourceCard {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.categoryCard {
+  flex-direction: column;
+  justify-content: center; /* Center content vertically */
+  padding: 1.5rem 1rem;
+  text-align: center;
+}
+
+.activeCategoryCard {
+  background: #eff6ff;
+  border-color: #3b82f6 !important; /* Use !important if inline style overrides */
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(59, 130, 246, 0.2);
+}
+
+.quickActionIcon,
+.categoryIcon,
+.resourceIcon {
+  width: 60px; /* Adjusted for consistency */
+  height: 60px; /* Adjusted for consistency */
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.categoryIcon {
+  width: 50px;
+  height: 50px;
+}
+
+.quickActionContent {
+  flex: 1;
+}
+
+.quickActionTitle,
+.resourceTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 0.25rem 0;
+}
+
+.quickActionDescription {
+  color: #6b7280;
+  margin: 0;
+  font-size: 0.875rem;
+}
+
+.categoryName {
+  font-weight: 500;
+  color: #374151;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.resultsCount {
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.faqList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.faqItem {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.faqQuestion {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background: #f9fafb;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #1f2937;
+  transition: all 0.2s;
+  text-align: left;
+}
+
+.faqAnswer {
+  padding: 1rem 1.5rem;
+  background: white;
+  border-top: 1px solid #e5e7eb;
+}
+
+.twoColumnSection {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.ticketsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ticketItem {
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #f9fafb;
+}
+
+.ticketHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.ticketId {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #6b7280;
+}
+
+.ticketStatus {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.ticketSubject {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 0.5rem 0;
+}
+
+.ticketMeta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.ticketDate,
+.ticketAgent,
+.resourceDownloads {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.formRow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #375151;
+}
+
+.input,
+.select,
+.textarea {
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 1rem;
+  transition: all 0.2s;
+  outline: none;
+}
+
+.select {
+  background: white;
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 120px;
+  color: #375151;
+  background-color: #f8f0cc;
+}
+
+.submitButton,
+.resourceButton,
+.chatSendButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background: #f3a508;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+.submitButton {
+  margin-top: 0.5rem;
+}
+
+.resourceButton,
+.chatSendButton {
+  width: 40px;
+  height: 40px;
+  padding: 0; /* Remove padding for square button */
+}
+
+/* Hover effects */
+.submitButton:hover,
+.resourceButton:hover,
+.chatSendButton:hover {
+  background-color: #fab743;
+}
+
+/* Resource specific styles */
+.resourceIcon {
+  background: #f8f0cc;
+}
+
+.resourceContent {
+  flex: 1;
+}
+
+.resourceMeta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.875rem;
+  color: #6b7c80;
+}
+
+.resourceType {
+  background: #f8f0cc;
+  color: #f3a508;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+/* Chat overlay styles */
+.chatOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.chatWindow {
+  width: 400px;
+  height: 500px;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.chatHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #3b82f6;
+  color: white;
+}
+
+.chatHeaderInfo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.chatTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.chatSubtitle {
+  font-size: 0.875rem;
+  margin: 0;
+  opacity: 0.8;
+}
+
+.chatCloseButton {
+  width: 30px;
+  height: 30px;
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.chatCloseButton:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.chatMessages {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.agentMessage {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.messageAvatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f3f4f6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
+
+.messageContent {
+  flex: 1;
+}
+
+.messageTime {
+  font-size: 0.75rem;
+  color: #9ca3af;
+}
+
+.chatInput {
+  display: flex;
+  padding: 1rem;
+  border-top: 1px solid #e5e7eb;
+  gap: 0.5rem;
+}
+
+.chatInputField {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+}
+
+/* Media Queries (Responsive Design) */
+@media (max-width: 768px) {
+  .mainTitle {
+    font-size: 2.2rem;
+  }
+  .subtitle {
+    font-size: 1rem;
+  }
+  .twoColumnSection {
+    grid-template-columns: 1fr; /* Stack columns on smaller screens */
+  }
+  .formRow {
+    grid-template-columns: 1fr; /* Stack form inputs */
+  }
+  .quickActionsGrid,
+  .categoriesGrid,
+  .resourcesGrid {
+    grid-template-columns: 1fr; /* Stack cards */
+  }
+}
+
+@media (max-width: 480px) {
+  .quickActionCard,
+  .categoryCard,
+  .resourceCard {
+    flex-direction: column; /* Stack content within cards */
+    text-align: center;
+    padding: 1rem;
+  }
+  .quickActionContent,
+  .resourceContent {
+    text-align: center;
+  }
+  .searchIcon {
+    display: none; /* Hide search icon on very small screens if desired */
+  }
+  .searchInput {
+    padding-left: 1rem; /* Adjust padding if icon is hidden */
+  }
+}
