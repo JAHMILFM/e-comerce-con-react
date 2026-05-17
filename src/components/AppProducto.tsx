@@ -4,7 +4,6 @@ import data from "../data/db.json";
 import { PayPalScriptProvider, PayPalButtons } from "@paypal/react-paypal-js";
 import "../components/css/Producto.css";
 import { Link } from 'react-router-dom';
-
 import {
 
   Share2,
@@ -102,18 +101,18 @@ const AppProducto = () => {
   };
 
   try {
-    const res = await fetch(`http://localhost:3001/Carrito?id=${productoId}`);
+    const res = await fetch(`http://localhost:3000/Carrito?id=${productoId}`);
     const dataExistente = await res.json();
 
     if (dataExistente.length > 0) {
       const existente = dataExistente[0];
-      await fetch(`http://localhost:3001/Carrito/${existente.id}`, {
+      await fetch(`http://localhost:3000/Carrito/${existente.id}`, {
         method: "PATCH",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ quantity: existente.quantity + quantity })
       });
     } else {
-      await fetch(`http://localhost:3001/Carrito`, {
+      await fetch(`http://localhost:3000/Carrito`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(itemCarrito)

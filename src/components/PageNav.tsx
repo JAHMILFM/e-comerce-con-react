@@ -4,7 +4,7 @@ import { Link, useNavigate } from 'react-router-dom';
 const PageNav = () => {
   const [cartItems] = useState(0);
   const [showMobileMenu, setShowMobileMenu] = useState(false);
-  const [usuario, setUsuario] = useState<{ nombre: string; tipo: string } | null>(null);
+  const [usuario, setUsuario] = useState<{ nombre: string } | null>(null);
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -191,10 +191,6 @@ const PageNav = () => {
             <a href="/Ofert" style={navLinkStyle}>Ofertas</a>
             <Link to="/usuario" style={navLinkStyle}>Usuario</Link>
             <a href="/Soport" style={navLinkStyle}>Soporte</a>
-            {usuario?.tipo === "admin" && (
-                <Link to="/admin" style={navLinkStyle}>Administrador</Link>
-              )}
-
           </nav>
 
           <div style={actionsStyle}>

@@ -54,7 +54,7 @@ const AppCarrito = () => {
   useEffect(() => {
   const fetchCarrito = async () => {
     try {
-      const res = await fetch(`http://localhost:3001/Carrito?userId=${userId}`);
+      const res = await fetch(`http://localhost:3000/Carrito?userId=${userId}`);
       const data = await res.json();
 
       const adaptado = data.map((item: any) => ({

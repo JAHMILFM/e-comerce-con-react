@@ -8,7 +8,6 @@ const categoriasFijas = [
   { name: "Laptops", icon: "💻" },
   { name: "Tablets", icon: "📟" },
   { name: "Accesorios", icon: "🎧" },
-  { name: "Audio", icon:"🎧"},
 ]
 
 const PageProduct = () => {
@@ -23,7 +22,7 @@ const PageProduct = () => {
   useEffect(() => {
     const obtenerProductos = async () => {
       try {
-        const response = await axios.get("http://localhost:3001/Producto")
+        const response = await axios.get("http://localhost:3000/Producto")
         setProductos(response.data)
       } catch (error) {
         console.error("Error al obtener productos:", error)

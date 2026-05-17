@@ -70,7 +70,7 @@ const PageSoport = () => {
       mensaje: formData.message
     }
     try {
-      await axios.post("http://localhost:3001/reporte", ticketData)
+      await axios.post("http://localhost:3000/reporte", ticketData)
       alert("Ticket enviado correctamente")
       setFormData({ name: "", email: "", subject: "", message: "", priority: "medium" })
     } catch (error) {

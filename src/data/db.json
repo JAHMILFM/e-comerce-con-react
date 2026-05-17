@@ -73,13 +73,6 @@
       "id": "83cf"
     },
     {
-      "name": "Audio",
-      "icon": "🎧",
-      "count": 78,
-      "color": "#ea580c",
-      "id": "83cf"
-    },
-    {
       "name": "Accesorios",
       "icon": "🔌",
       "count": 445,
@@ -1294,47 +1287,6 @@
       "timeLeft": "2 días",
       "isFlashSale": true,
       "isFeatured": true
-    },
-    {
-      "id": "26",
-      "name": "AUDIFONO RAZER BLACKSHARK V2 X",
-      "price": 250,
-      "originalPrice": 300,
-      "image": "https://www.mmstoreperu.com/cdn/shop/products/iil-233061-642421_1000x.png?v=1689177520",
-      "images": [
-        "https://www.mmstoreperu.com/cdn/shop/files/AUDIFONO-RAZER-BLACKSHARK-V2-X-_-3.5MM-_-7.1-_-NEGRO_1000x.png?v=1689177403",
-        "https://www.lacuracao.pe/media/catalog/product/r/z/rz04-03240100-1.jpg?quality=80&bg-color=255"
-      ],
-      "rating": 4.9,
-      "reviews": 1500,
-      "category": "Audio",
-      "badge": "Nuevo",
-      "discount": "20",
-      "inStock": true,
-      "stockCount": 25,
-      "description": "Producto de buena calidad para las personas que quieren otro nivel de audio",
-      "features": [
-        "Buena calidad",
-        "Resistente al agua",
-        "audio de alta calidad"
-      ],
-      "specifications": {
-        "Dimensiones": "3.5mm",
-        "Peso": "240 gramos",
-        "Batería": "No tiene",
-        "Conectividad": "mediante Jack",
-        "Colores Disponibles": "negro, rosa"
-      },
-      "sizes": [],
-      "colors": [
-        "negro",
-        "rosa"
-      ],
-      "brand": "Razer",
-      "location": "Lima",
-      "timeLeft": "3",
-      "isFlashSale": false,
-      "isFeatured": false
     }
   ],
   "Carrito": [
@@ -1346,6 +1298,15 @@
       "price": 599,
       "quantity": 1,
       "image": "https://mac-center.com.pe/cdn/shop/files/iPad_Air_13_M2_WiFi_Space_Gray_PDP_Image_Position_1b__COES_04ec16c3-5fa3-4b0c-acf7-9c52735063c1.jpg?v=1720076443&width=823"
+    },
+    {
+      "id": "25-anthony",
+      "productId": "25",
+      "userId": "anthony",
+      "name": "Acer Nitro VG271 Monitor",
+      "price": 229,
+      "quantity": 1,
+      "image": "https://m.media-amazon.com/images/I/81DJ-HL3HzL.jpg"
     },
     {
       "id": "2-anthony",
